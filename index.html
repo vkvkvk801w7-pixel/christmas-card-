@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
 <meta name="theme-color" content="#10251f">
-<title>给你的圣诞来信</title>
+<title>给小等的圣诞来信</title>
 <style>
 :root{--cream:#fff6e9;--gold:#f4d89a;--red:#a8323d;--green:#183c32}
 *{box-sizing:border-box}
@@ -46,19 +46,19 @@ h1{font-family:Georgia,"Songti SC",serif;font-weight:400;font-size:clamp(32px,9v
   <section class="card">
     <div class="tree">🎄</div>
     <div class="lights">✦　·　✧　·　✦</div>
-    <p class="intro">冬天的夜晚有些冷，<br>但我想把这一点温暖，亲手送到你面前。</p>
+    <p class="intro">冬天的夜晚有些冷，<br>但我想把一些温暖，亲手送到你面前。</p>
     <button class="gift" id="openGift" aria-label="打开圣诞礼物">
       <span class="emoji">🎁</span>
-      <small>点一下，打开你的圣诞礼物</small>
+      <small>点一下，打开小等的圣诞礼物</small>
     </button>
     <article class="message" id="letter">
-      <h2>To：我最喜欢的你</h2>
+      <h2>To：亲爱的小等</h2>
       <p>圣诞快乐。</p>
-      <p>今年的圣诞节，我想把一句简单的话认真地送给你：很高兴生命里有你。</p>
-      <p>我希望你在忙碌的时候也能好好休息，在疲惫的时候有人可以依靠，在每一个普通的日子里，都能遇见一点值得开心的小事。</p>
-      <p>愿这个冬天的雪替我轻轻拥抱你，愿往后的日子有热气腾腾的生活，也有许多值得期待的瞬间。</p>
-      <p>礼物也许不大，但这份祝福是真的。希望你今晚开心，往后的每一天也都平安、自在、被爱。</p>
-      <p class="sign">圣诞快乐，我的女孩。<br>永远祝你幸福 <span class="heart">♥</span></p>
+      <p>今年的圣诞节，没有雪，没有雨，有的是不同的感觉。</p>
+      <p>我希望在忙碌的时候你能好好照顾自己，在疲惫的时候可以好好休息，在每一个普通的日子里，都能遇见一点值得开心的小事。</p>
+      <p>愿这个冬天的气息替我轻轻拥抱你，愿往后的日子有热气腾腾的生活，也有许多值得期待的瞬间。</p>
+      <p>第一次这样做了贺卡，希望你今晚开心，往后的每一天也都平安自在、永远被爱。</p>
+      <p class="sign">圣诞快乐，小等宝宝。<br>永远祝你幸福 <span class="heart">♥</span></p>
     </article>
     <div class="actions">
       <button id="again" type="button">再看一次礼物</button>
@@ -88,7 +88,7 @@ document.getElementById('again').addEventListener('click',()=>{
   window.scrollTo({top:0,behavior:'smooth'});
 });
 document.getElementById('copy').addEventListener('click',async()=>{
- const text='圣诞快乐。很高兴生命里有你。愿你在忙碌时好好休息，在疲惫时有人依靠，在每一个普通的日子里都遇见值得开心的小事。愿这个冬天有人拥抱你，往后的日子平安、自在、被爱。圣诞快乐，我的女孩。♥';
+ const text='圣诞快乐，很高兴生命里有你。愿你在忙碌时好好休息，在疲惫时有人依靠，在每一个普通的日子里都遇见值得开心的小事。愿这个冬天喜乐安康，往后的日子平安自在、永远被爱。圣诞快乐，小等宝宝。♥';
  try{await navigator.clipboard.writeText(text);alert('祝福语已复制');}
  catch(e){alert(text);}
 });
